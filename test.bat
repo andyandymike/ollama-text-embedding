@@ -1,0 +1,1 @@
+docker exec -it ollama-text-embedding ollama run qwen3-embedding:0.6b
